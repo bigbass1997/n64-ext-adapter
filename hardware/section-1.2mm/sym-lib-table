@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "n64-ext-adapter")(type "KiCad")(uri "/data/projects/n64-ext-adapter/n64-ext-adapter.kicad_sym")(options "")(descr ""))
+)

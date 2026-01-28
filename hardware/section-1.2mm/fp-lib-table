@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "n64-ext-port")(type "KiCad")(uri "${KIPRJMOD}/../n64-ext-port.pretty")(options "")(descr ""))
+)
